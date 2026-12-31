@@ -3,217 +3,60 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Akansha Santu | Python, Django and IoT</title>
-<meta name="description" content="Portfolio of Akansha Santu, MCA student skilled in Python, Django, SQL and IoT.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%8C%B1%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<title>Akansha Santu</title>
+<meta name="claude:search" content="A black and white professional portfolio of an MCA student, with a particle-animated name, floating gadget drawings, about, skills, education, a project and contact links.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#eef2fb; --surface:#ffffff; --ink:#0f1a33; --muted:#51607f; --line:#cfd8ee; --a:#3b5bdb; --g:#10916a; --pop:#dfe7ff;
-  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
-  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
-  box-sizing:border-box;
-  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--bg:#0c1224;--surface:#151d36;--ink:#e8edfb;--muted:#9eaad0;--line:#27335a;--a:#8aa6ff;--g:#4fd3a0;--pop:#1d2850;color-scheme:dark}
-}
-:root[data-theme="dark"]{--bg:#0c1224;--surface:#151d36;--ink:#e8edfb;--muted:#9eaad0;--line:#27335a;--a:#8aa6ff;--g:#4fd3a0;--pop:#1d2850;color-scheme:dark}
-html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.08rem/1.65 var(--body);overflow-x:hidden}
-a{color:var(--a)}
-a:focus-visible,.btn:focus-visible{outline:3px solid var(--a);outline-offset:3px;border-radius:6px}
-.wrap{max-width:66rem;margin:0 auto;padding:0 1.25rem}
-h1,h2,h3{font-family:var(--display);margin:0;line-height:1.05}
-h2{font-size:clamp(2rem,5.5vw,3.4rem);font-weight:800;letter-spacing:-.02em;margin-bottom:1.2rem}
-h3{font-size:1.25rem;font-weight:500}
-header.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem 0;flex-wrap:wrap}
-.top nav{display:flex;gap:1.2rem;flex-wrap:wrap}
-.top nav a{color:var(--ink);text-decoration:none;font-weight:500}
-.top nav a:hover{color:var(--a)}
-.logo{font-family:var(--display);font-weight:800;font-size:1.2rem}
-.hero{padding:2.5rem 0 3.5rem}
-.name{display:block;width:100%;height:clamp(180px,38vw,380px);position:relative;color:var(--ink)}
-.name canvas{display:block;width:100%;height:100%;touch-action:pan-y}
-.hello{font-family:var(--display);font-size:clamp(1.4rem,3.6vw,2.1rem);max-width:38rem;margin:1.8rem 0 1.6rem;font-weight:500;line-height:1.25}
-.pills{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem;padding:0;list-style:none}
-.pills li{background:var(--pop);padding:.35rem .9rem;border-radius:99px;font-weight:500}
-.btns{display:flex;gap:.7rem;flex-wrap:wrap}
-.btn{display:inline-block;padding:.75rem 1.3rem;border-radius:99px;font-weight:500;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
-.btn.main{background:var(--a);border-color:var(--a);color:#fff}
-:root[data-theme="dark"] .btn.main,.dk .btn.main{color:#0c1224}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn.main{color:#0c1224}}
-.btn:hover{transform:translateY(-2px)}
-.do{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));padding-bottom:3.5rem}
-.do div{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:1.5rem}
-.do h3{font-size:1.5rem;font-weight:800;margin-bottom:.5rem}
-.do p{margin:0;color:var(--muted)}
-.strip{border-block:2px solid var(--ink);overflow:hidden;white-space:nowrap;padding:.9rem 0;background:var(--pop)}
-.track{display:inline-block;animation:slide 28s linear infinite;font-family:var(--display);font-size:1.7rem;font-weight:800}
-.track span{margin:0 1.4rem}
-.track i{color:var(--g);font-style:normal}
-@keyframes slide{to{transform:translateX(-50%)}}
-@media (prefers-reduced-motion:reduce){.track{animation:none}.btn:hover{transform:none}}
-section{padding:4rem 0}
-.case{display:grid;gap:2rem;grid-template-columns:1.1fr 1fr;background:var(--surface);border:2px solid var(--ink);border-radius:28px;padding:clamp(1.3rem,4vw,2.6rem)}
-.case h2{font-size:clamp(1.8rem,4.5vw,2.8rem)}
-.case p{color:var(--muted)}
-.flow{display:grid;gap:.5rem;align-content:center;margin:0;padding:0;list-style:none;counter-reset:s}
-.flow li{counter-increment:s;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem .8rem 3.2rem;position:relative;font-weight:500}
-.flow li::before{content:counter(s);position:absolute;left:.9rem;top:50%;transform:translateY(-50%);width:1.7rem;height:1.7rem;border-radius:50%;background:var(--a);color:var(--bg);display:grid;place-items:center;font-size:.9rem}
-.flow small{display:block;color:var(--muted);font-weight:400}
-.stack{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.2rem;padding:0;list-style:none}
-.stack li{border:1px solid var(--line);padding:.25rem .8rem;border-radius:99px;font-size:.95rem}
-.tools{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr))}
-.tools div{border-top:4px solid var(--g);padding-top:.7rem}
-.tools p{margin:.3rem 0 0;color:var(--muted)}
-.certs{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.6rem;padding:0;list-style:none}
-.certs li{background:var(--surface);border:1px solid var(--line);padding:.5rem 1rem;border-radius:12px;font-weight:500}
-.years{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr))}
-.years div{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:1.2rem}
-.years b{display:block;font-family:var(--display);font-size:2.6rem;font-weight:800;line-height:1;color:var(--a);margin-bottom:.5rem}
-.years p{margin:.2rem 0 0;color:var(--muted)}
-.talk{text-align:center;padding:5rem 0 3rem}
-.talk h2{font-size:clamp(2.4rem,8vw,5rem)}
-.talk a.mail{display:inline-block;font-family:var(--display);font-size:clamp(1.2rem,4vw,2.2rem);font-weight:500;word-break:break-all}
-.talk .btns{justify-content:center;margin-top:1.4rem}
-footer{padding:1rem 0 3rem;color:var(--muted);text-align:center;font-size:.9rem}
-@media (max-width:760px){.case{grid-template-columns:1fr}}
-
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
-header.top{display:block;padding:0;position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 86%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
-header.top.scrolled{border-bottom-color:var(--line)}
-.bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding-top:.8rem;padding-bottom:.8rem}
-.top nav a.on{color:var(--a)}
-.progress{position:fixed;left:0;right:0;top:env(safe-area-inset-top,0px);height:3px;z-index:40}
-.progress i{display:block;height:100%;width:0;background:var(--g)}
-.hero{position:relative;isolation:isolate}
-.hero::before{content:"";position:absolute;inset:-5rem -25% auto -25%;height:30rem;background:radial-gradient(closest-side,color-mix(in srgb,var(--a) 24%,transparent),transparent);z-index:-1;pointer-events:none}
-.spot{position:relative;overflow:hidden}
-.spot::after{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--a) 18%,transparent),transparent 70%);opacity:0;transition:opacity .25s;pointer-events:none}
-.spot:hover::after{opacity:1}
-.do div,.years div{transition:transform .25s,border-color .25s}
-.do div:hover,.years div:hover{transform:translateY(-4px);border-color:var(--a)}
-.strip:hover .track{animation-play-state:paused}
-.flow li{transition:transform .35s,border-color .35s,background .35s}
-.flow li.lit{transform:translateX(8px);border-color:var(--a);background:var(--pop)}
-.sim{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.4fr;gap:1rem 2rem;align-items:center;border-top:1px dashed var(--line);padding-top:1.4rem}
-.sim p{margin:.3rem 0 0}
-.sim label{display:flex;justify-content:space-between;font-weight:500}
-.sim input{width:100%;accent-color:var(--a);margin:.4rem 0 .6rem}
-.meter{position:relative;height:14px;border-radius:99px;background:var(--bg);border:1px solid var(--line);overflow:hidden}
-.meter i{display:block;height:100%;width:50%;background:var(--a);transition:width .2s,background .2s}
-.meter i.dry{background:#e08a3c}
-.meter b{position:absolute;left:35%;top:0;bottom:0;width:2px;background:var(--ink)}
-.state{font-weight:500;color:var(--ink)!important}
-.state::before{content:"";display:inline-block;width:.7rem;height:.7rem;border-radius:50%;background:var(--g);margin-right:.5rem}
-.state.on::before{background:#e08a3c}
-.rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
-.rv.in{opacity:1;transform:none}
-@media (max-width:760px){.sim{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.do div:hover,.years div:hover{transform:none}}
+:root{--bg:#0a0a0a;--card:#151515;--ink:#f4f4f4;--mut:#a8a8a8;--line:#333;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 Figtree,sans-serif;overflow-x:hidden}
+main,header{max-width:64rem;margin:0 auto;padding:0 1.3rem;position:relative}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.1;margin:0 0 .8rem}
+h2{font-size:clamp(1.8rem,5vw,2.8rem)}
+header{min-height:92vh;display:flex;flex-direction:column;justify-content:center}
+.name{display:block;height:clamp(190px,36vw,380px);color:var(--ink)}
+.name canvas{width:100%;height:100%;display:block;touch-action:pan-y}
+section{padding:4.5rem 0;border-top:1px solid var(--line)}
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.4rem;transition:transform .3s,border-color .3s}
+.card:hover{transform:translateY(-6px);border-color:var(--ink)}
+.card svg{width:56px;height:56px}
+svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.gad{position:fixed;inset:0;pointer-events:none;opacity:.13}
+.gad svg{position:absolute;width:clamp(60px,11vw,140px);height:auto;animation:fl 7s ease-in-out infinite}
+.gad svg:nth-child(even){animation-delay:-3.5s}
+@keyframes fl{50%{transform:translateY(-24px) rotate(6deg)}}
+.r{opacity:0;transform:translateY(40px);transition:opacity .7s,transform .7s}.r.in{opacity:1;transform:none}
+.btn{display:inline-block;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600;border-radius:8px;padding:.7rem 1.3rem;margin:.3rem .4rem .3rem 0}
+.btn:hover,.btn.main{background:var(--ink);color:var(--bg)}
+@media(prefers-reduced-motion:reduce){.gad svg{animation:none}.r{opacity:1;transform:none;transition:none}}
+#boot{position:fixed;inset:0;z-index:20;background:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;animation:gone .5s 1.8s forwards}
+#boot div{width:220px;height:6px;border:1px solid #fff}#boot div::after{content:"";display:block;height:100%;background:#fff;animation:fill 1.6s forwards}
+@keyframes fill{from{width:0}to{width:100%}}@keyframes gone{to{opacity:0;visibility:hidden}}
+.screen{border:10px solid #2a2a2a;border-radius:16px 16px 0 0;background:#000;min-height:170px;padding:1.4rem;font:600 1.25rem/1.6 monospace;max-width:40rem;margin:auto}
+.screen i{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.base{height:14px;background:#555;border-radius:0 0 20px 20px;max-width:46rem;margin:0 auto 1.4rem}
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+.tool{color:inherit;font:inherit;cursor:pointer;min-width:8rem}.tool.on{background:#f4f4f4;color:#000}
+@media(prefers-reduced-motion:reduce){#boot{display:none}.screen i{animation:none}}
 </style>
 </head>
 <body>
-<div class="progress" aria-hidden="true"><i id="bar"></i></div>
-<header class="top"><div class="wrap bar">
-  <span class="logo">AS</span>
-  <nav aria-label="Sections"><a href="#work">Work</a><a href="#toolbox">Toolbox</a><a href="#journey">Journey</a><a href="#contact">Contact</a></nav>
-</div></header>
-<div class="wrap">
-
-<main>
-<div class="hero">
-  <h1><span class="name"><canvas id="pt" role="img" aria-label="Akansha Santu">Akansha Santu</canvas></span></h1>
-  <p class="hello">Hi, I’m an MCA student who likes turning code into things that move, sense and respond.</p>
-  
-  <div class="btns">
-    <a class="btn main" href="#work">See my work</a>
-    <a class="btn" href="#contact">Say hello</a>
-  </div>
-</div>
-
-<div class="do">
-  <div><h3>I build with code</h3><p>Python, Django, SQL, HTML and CSS, backed by MySQL for the data.</p></div>
-  <div><h3>I connect it to hardware</h3><p>Arduino and GSM-based IoT projects that react to the real world.</p></div>
-  <div><h3>I care how it feels</h3><p>Certified in UI/UX design and Flutter, so apps are made for people to use.</p></div>
-</div>
-</div>
-
-<div class="strip" aria-hidden="true"><div class="track">
-  <span>Python <i>✦</i></span><span>Django <i>✦</i></span><span>SQL <i>✦</i></span><span>MySQL <i>✦</i></span><span>HTML <i>✦</i></span><span>CSS <i>✦</i></span><span>Arduino <i>✦</i></span><span>IoT <i>✦</i></span><span>Git <i>✦</i></span><span>Flutter <i>✦</i></span>
-  <span>Python <i>✦</i></span><span>Django <i>✦</i></span><span>SQL <i>✦</i></span><span>MySQL <i>✦</i></span><span>HTML <i>✦</i></span><span>CSS <i>✦</i></span><span>Arduino <i>✦</i></span><span>IoT <i>✦</i></span><span>Git <i>✦</i></span><span>Flutter <i>✦</i></span>
-</div></div>
-
-<div class="wrap">
-<section id="work">
-  <div class="case">
-    <div>
-      <h2>A field that waters itself</h2>
-      <p>My IoT-based smart irrigation system measures soil moisture in real time and switches the water motor on its own. Through GSM communication, the motor can also be monitored and controlled remotely.</p>
-      <p>The result is better water management with much less manual work.</p>
-      <ul class="stack"><li>Arduino Uno</li><li>GSM module</li><li>Soil moisture sensors</li><li>Relay modules</li></ul>
-    </div>
-    <ol class="flow" aria-label="How the system works">
-      <li>Soil moisture sensors<small>Read how dry the soil is</small></li>
-      <li>Arduino Uno<small>Decides when to water</small></li>
-      <li>Relay modules<small>Switch the motor on and off</small></li>
-      <li>GSM module<small>Remote monitoring and control</small></li>
-    </ol>
-    <div class="sim">
-      <div><h3>Try the logic</h3><p>Slide the moisture level. Below the example threshold of 35%, the motor switches on.</p></div>
-      <div>
-        <label for="m">Soil moisture <output id="mv">50%</output></label>
-        <input type="range" id="m" min="0" max="100" value="50">
-        <div class="meter"><i id="mf"></i><b></b></div>
-        <p class="state" id="ms" aria-live="polite">Soil is moist. Motor is off.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="toolbox">
-  <h2>My toolbox</h2>
-  <div class="tools">
-    <div><h3>Languages and web</h3><p>Python, SQL, HTML, CSS</p></div>
-    <div><h3>Framework</h3><p>Django</p></div>
-    <div><h3>Database</h3><p>MySQL</p></div>
-    <div><h3>IoT and hardware</h3><p>Arduino Uno, GSM module</p></div>
-    <div><h3>Tools</h3><p>Git and GitHub</p></div>
-  </div>
-  <ul class="certs" aria-label="Certifications"><li>Certified: Python Django</li><li>Certified: Flutter</li><li>Certified: UI/UX Design</li></ul>
-  
-</section>
-
-<section id="journey">
-  <h2>My journey</h2>
-  <div class="years">
-    <div><b>2026</b><h3>MCA</h3><p>Rajagiri College of Social Sciences, now</p></div>
-    <div><b>2023</b><h3>BCA</h3><p>St. Joseph’s College, Devagiri, finished 2026</p></div>
-    <div><b>2022</b><h3>Higher Secondary</h3><p>Commerce with Computer Application, FMGHSS</p></div>
-    <div><b>2021</b><h3>SSLC</h3><p>Girijyothi CMI Public School</p></div>
-  </div>
-</section>
-
-<section id="contact" class="talk">
-  <h2>Let’s build something.</h2>
-  <p style="color:var(--muted)">I’m open to opportunities in IT.</p>
-  <a class="mail" href="mailto:akanshasantu345@gmail.com">akanshasantu345@gmail.com</a>
-  <div class="btns">
-    <a class="btn main" href="https://www.linkedin.com/in/akanshasantu/" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="btn" href="tel:+919544091391">+91 9544091391</a>
-    <a class="btn" href="/Akansha_Santu_Resume.pdf" download="Akansha_Santu_Resume.pdf">Download resume</a>
-  </div>
-</section>
-</div>
-<footer>© 2026 Akansha Santu</footer>
-</main>
+<div id="boot" aria-hidden="true"><b>Starting Akansha’s portfolio…</b><div></div></div>
+<div class="gad" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true" style="right:6%;top:10%"><rect x="12" y="12" width="40" height="28" rx="3"/><path d="M4 48h56l-4-8H8z"/></svg><svg viewBox="0 0 64 64" aria-hidden="true" style="left:3%;top:34%"><rect x="20" y="6" width="24" height="52" rx="5"/><path d="M28 50h8"/></svg><svg viewBox="0 0 64 64" aria-hidden="true" style="right:4%;top:48%"><path d="M12 40v-8a20 20 0 0 1 40 0v8"/><rect x="8" y="36" width="10" height="18" rx="4"/><rect x="46" y="36" width="10" height="18" rx="4"/></svg><svg viewBox="0 0 64 64" aria-hidden="true" style="left:8%;top:72%"><rect x="18" y="18" width="28" height="28" rx="4"/><path d="M26 8v10M38 8v10M26 46v10M38 46v10M8 26h10M8 38h10M46 26h10M46 38h10"/></svg><svg viewBox="0 0 64 64" aria-hidden="true" style="right:12%;top:78%"><rect x="6" y="10" width="52" height="34" rx="3"/><path d="M24 56h16M32 44v12M20 22l-6 5 6 5M30 33l4-12"/></svg><svg viewBox="0 0 64 64" aria-hidden="true" style="left:44%;top:4%"><rect x="18" y="18" width="28" height="28" rx="8"/><path d="M24 18l2-12h12l2 12M24 46l2 12h12l2-12M32 26v7h5"/></svg></div><header><h1><span class="name"><canvas id="pt" role="img" aria-label="Akansha Santu">Akansha Santu</canvas></span></h1>
+<p style="font-size:1.35rem;max-width:36rem">MCA student with a computer applications background, looking for opportunities to apply my skills and grow in the IT industry.</p>
+<p><a class="btn main" href="#about">About me</a><a class="btn" href="#play">Play my mission</a><a class="btn" href="#contact">Contact me</a></p></header><main>
+<section id="about" class="r"><h2>About me</h2><p>I completed my BCA at St. Joseph’s College, Devagiri, in 2026 and I’m now pursuing my MCA at Rajagiri College of Social Sciences. I work with Python, SQL and web technologies, and I value clear communication, teamwork and quick learning.</p></section>
+<section id="desk"><h2>My desk</h2><p>Tap a gadget and watch the screen.</p>
+<div class="screen"><span id="type" aria-live="polite"></span><i>▌</i></div><div class="base"></div><div class="tools"><button type="button" class="card tool" data-t="I build web applications with Python, Django, HTML and CSS."><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="12" width="40" height="28" rx="3"/><path d="M4 48h56l-4-8H8z"/></svg><br>Laptop</button><button type="button" class="card tool" data-t="I design screens people enjoy using. Certified in UI/UX and Flutter."><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="20" y="6" width="24" height="52" rx="5"/><path d="M28 50h8"/></svg><br>Phone</button><button type="button" class="card tool" data-t="I connect code to hardware with Arduino Uno and GSM."><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="18" y="18" width="28" height="28" rx="4"/><path d="M26 8v10M38 8v10M26 46v10M38 46v10M8 26h10M8 38h10M46 26h10M46 38h10"/></svg><br>Chip</button><button type="button" class="card tool" data-t="I listen first. Communication and teamwork are my strengths."><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 40v-8a20 20 0 0 1 40 0v8"/><rect x="8" y="36" width="10" height="18" rx="4"/><rect x="46" y="36" width="10" height="18" rx="4"/></svg><br>Headphones</button></div></section>
+<section id="play"><h2>Mission: collect my skills</h2>
+<p>Hold the buttons or use the arrow keys to drive. Pick up all the skills.</p>
+<canvas id="g" width="640" height="260" style="width:100%;background:#000;border:1px solid var(--line);border-radius:14px" role="img" aria-label="Driving mini game"></canvas>
+<p><button class="btn" id="bl" type="button">◀ Back</button><button class="btn" id="br" type="button">Drive ▶</button><span id="hud" aria-live="polite">Skills 0 / 8</span></p></section>
+<section><h2>What I do</h2><div class="grid"><div class="card r"><svg viewBox="0 0 64 64" aria-hidden="true" style=""><rect x="12" y="12" width="40" height="28" rx="3"/><path d="M4 48h56l-4-8H8z"/></svg><h3>Web development</h3><div>Python, Django, HTML and CSS</div></div><div class="card r"><svg viewBox="0 0 64 64" aria-hidden="true" style=""><rect x="6" y="10" width="52" height="34" rx="3"/><path d="M24 56h16M32 44v12M20 22l-6 5 6 5M30 33l4-12"/></svg><h3>Databases</h3><div>SQL and MySQL</div></div><div class="card r"><svg viewBox="0 0 64 64" aria-hidden="true" style=""><rect x="18" y="18" width="28" height="28" rx="4"/><path d="M26 8v10M38 8v10M26 46v10M38 46v10M8 26h10M8 38h10M46 26h10M46 38h10"/></svg><h3>IoT and hardware</h3><div>Arduino Uno and GSM module</div></div><div class="card r"><svg viewBox="0 0 64 64" aria-hidden="true" style=""><rect x="20" y="6" width="24" height="52" rx="5"/><path d="M28 50h8"/></svg><h3>App and UI design</h3><div>Certified in Flutter and UI/UX Design</div></div></div><p>Tools: Git and GitHub. Also certified in Python Django.</p></section><section><h2>Strengths</h2><div class="grid"><div class="card r"><h3>Working with people</h3><div>Communication, leadership and team collaboration</div></div><div class="card r"><h3>Working on problems</h3><div>Problem solving, adaptability and time management</div></div><div class="card r"><h3>Languages</h3><div>English and Malayalam</div></div></div></section><section><h2>Education</h2><div class="grid"><div class="card r"><h3>2026 to present</h3><div>MCA, Rajagiri College of Social Sciences</div></div><div class="card r"><h3>2023 to 2026</h3><div>BCA, St. Joseph’s College, Devagiri</div></div><div class="card r"><h3>2022 to 2023</h3><div>Higher Secondary, Commerce with Computer Application, FMGHSS</div></div><div class="card r"><h3>2021</h3><div>SSLC, Girijyothi CMI Public School</div></div></div></section><section class="r"><h2>Project</h2><h3>IoT-based irrigation system</h3><p>Automates irrigation from real-time soil moisture readings using Arduino Uno, sensors and relays, with remote monitoring and motor control over GSM.</p></section><section id="contact"><h2>Get in touch</h2><a class="btn" href="mailto:akanshasantu345@gmail.com">Email</a><a class="btn" href="https://www.linkedin.com/in/akanshasantu/">LinkedIn</a><a class="btn" href="https://github.com/akanshakukku">GitHub</a><a class="btn main" href="/Akansha_Santu_Resume.pdf" download>Download resume</a></section></main>
 <script>
 (function(){
-var cv=document.getElementById('pt'),ctx=cv.getContext('2d'),P=[],W=0,H=0,dpr=1,col='#000',HI='#ff5a36',R=120,
+var cv=document.getElementById('pt'),ctx=cv.getContext('2d'),P=[],W=0,H=0,dpr=1,col='#000',HI='#8a8a8a',R=120,
 mx=-999,my=-999,t0=0,vis=true,
 reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 function build(skip){
@@ -279,33 +122,42 @@ matchMedia('(prefers-color-scheme: dark)').addEventListener('change',function(){
 var fl=(document.fonts&&document.fonts.load)?document.fonts.load('800 100px "Bricolage Grotesque"'):Promise.resolve();
 fl.catch(function(){}).then(start);
 })();
-</script>
+</script><script>var o=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting)x.target.classList.add('in')})},{threshold:.1});document.querySelectorAll('.r').forEach(function(x){o.observe(x)});</script>
 <script>
 (function(){
-var rd=matchMedia('(prefers-reduced-motion: reduce)').matches,
-hd=document.querySelector('header.top'),bar=document.getElementById('bar');
-function sc(){var h=document.documentElement,m=h.scrollHeight-h.clientHeight;bar.style.width=(m>0?h.scrollTop/m*100:0)+'%';hd.classList.toggle('scrolled',h.scrollTop>8);}
-addEventListener('scroll',sc,{passive:true});sc();
-document.querySelectorAll('.do div,.years div,.case').forEach(function(el){
-  el.classList.add('spot');
-  el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect();el.style.setProperty('--mx',(e.clientX-r.left)+'px');el.style.setProperty('--my',(e.clientY-r.top)+'px');});
-});
-if('IntersectionObserver' in window){
-  var links=document.querySelectorAll('.top nav a');
-  var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id);});}});},{rootMargin:'-45% 0px -50% 0px'});
-  document.querySelectorAll('section[id]').forEach(function(x){so.observe(x);});
-  if(!rd){
-    var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target);}});},{threshold:.12});
-    document.querySelectorAll('section,.do').forEach(function(x){x.classList.add('rv');ro.observe(x);});
-  }
+var c=document.getElementById('g'),x=c.getContext('2d'),hud=document.getElementById('hud');
+var K=['Python','Django','SQL','MySQL','HTML','CSS','IoT','Git'],car=60,dir=0,got=[],on=false;
+function at(i){return 260+i*230}
+function box(a,b,w,h,col){x.fillStyle=col;x.fillRect(a,b,w,h)}
+function draw(){
+  var cam=Math.max(0,car-200),i,j,px;
+  box(0,0,640,260,'#000');
+  for(i=0;i<30;i++){px=i*90-cam*.4;var h=60+(i*47)%110;box(px,200-h,70,h,'#222');for(j=0;j<h-20;j+=22){box(px+12,210-h+j,9,9,'#888');box(px+44,210-h+j,9,9,'#555')}}
+  box(0,200,640,60,'#333');for(i=0;i<40;i++)box(i*80-cam%80,230,36,4,'#eee');
+  x.font='600 17px Figtree,sans-serif';x.textAlign='center';
+  K.forEach(function(k,i){if(got[i])return;px=at(i)-cam;box(px-34,150,68,28,'#fff');x.fillStyle='#000';x.fillText(k,px,170)});
+  px=car-cam;box(px-38,184,76,22,'#fff');box(px-20,168,40,18,'#bbb');
+  x.fillStyle='#000';x.strokeStyle='#fff';x.lineWidth=3;[-22,22].forEach(function(o){x.beginPath();x.arc(px+o,208,10,0,7);x.fill();x.stroke()});
+  if(got.filter(Boolean).length===K.length){x.fillStyle='#fff';x.font='800 34px sans-serif';x.fillText('MISSION COMPLETE',320,90)}
 }
-var m=document.getElementById('m'),mf=document.getElementById('mf'),mv=document.getElementById('mv'),ms=document.getElementById('ms');
-function up(){var v=+m.value,dry=v<35;mf.style.width=v+'%';mf.classList.toggle('dry',dry);mv.textContent=v+'%';ms.classList.toggle('on',dry);ms.textContent=dry?'Soil is dry. Motor is on and watering.':'Soil is moist. Motor is off.';}
-m.addEventListener('input',up);up();
-if(!rd){var li=document.querySelectorAll('.flow li'),k=0;setInterval(function(){li.forEach(function(x,i){x.classList.toggle('lit',i===k);});k=(k+1)%li.length;},1400);}
+function loop(){
+  car=Math.min(at(7)+80,Math.max(40,car+dir*5));
+  K.forEach(function(k,i){if(!got[i]&&Math.abs(car-at(i))<40){got[i]=1;hud.textContent='Skills '+got.filter(Boolean).length+' / 8, got '+k}});
+  draw();if(dir){requestAnimationFrame(loop)}else on=false;
+}
+function go(d){dir=d;if(!on&&d){on=true;loop()}}
+[['bl',-1],['br',1]].forEach(function(b){var e=document.getElementById(b[0]);e.style.cssText='touch-action:none;user-select:none;background:none;font:inherit;color:inherit';
+  e.addEventListener('pointerdown',function(){go(b[1])});['pointerup','pointerleave','pointercancel'].forEach(function(n){e.addEventListener(n,function(){go(0)})})});
+addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d)go(d)});
+addEventListener('keyup',function(e){if(e.key.indexOf('Arrow')===0)go(0)});
+draw();
 })();
 </script>
-
-
+<script>
+(function(){var o=document.getElementById('type'),t,b=document.querySelectorAll('.tool');
+function type(s){clearInterval(t);var i=0;o.textContent='';t=setInterval(function(){o.textContent=s.slice(0,++i);if(i>=s.length)clearInterval(t)},28)}
+b.forEach(function(e){e.addEventListener('click',function(){b.forEach(function(x){x.classList.toggle('on',x===e)});type(e.dataset.t)})});
+type('Hello! I am Akansha. Pick a gadget below.');})();
+</script>
 </body>
 </html>
