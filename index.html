@@ -50,9 +50,9 @@ svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-lin
 <section id="desk"><h2>My desk</h2><p>Tap a gadget and watch the screen.</p>
 <div class="screen"><span id="type" aria-live="polite"></span><i>▌</i></div><div class="base"></div><div class="tools"><button type="button" class="card tool" data-t="I build web applications with Python, Django, HTML and CSS."><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="12" width="40" height="28" rx="3"/><path d="M4 48h56l-4-8H8z"/></svg><br>Laptop</button><button type="button" class="card tool" data-t="I design screens people enjoy using. Certified in UI/UX and Flutter."><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="20" y="6" width="24" height="52" rx="5"/><path d="M28 50h8"/></svg><br>Phone</button><button type="button" class="card tool" data-t="I connect code to hardware with Arduino Uno and GSM."><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="18" y="18" width="28" height="28" rx="4"/><path d="M26 8v10M38 8v10M26 46v10M38 46v10M8 26h10M8 38h10M46 26h10M46 38h10"/></svg><br>Chip</button><button type="button" class="card tool" data-t="I listen first. Communication and teamwork are my strengths."><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 40v-8a20 20 0 0 1 40 0v8"/><rect x="8" y="36" width="10" height="18" rx="4"/><rect x="46" y="36" width="10" height="18" rx="4"/></svg><br>Headphones</button></div></section>
 <section id="play"><h2>Mission: collect my skills</h2>
-<p>Hold the buttons or use the arrow keys to drive. Pick up all the skills.</p>
-<canvas id="g" width="640" height="260" style="width:100%;background:#000;border:1px solid var(--line);border-radius:14px" role="img" aria-label="Driving mini game"></canvas>
-<p><button class="btn" id="bl" type="button">◀ Back</button><button class="btn" id="br" type="button">Drive ▶</button><span id="hud" aria-live="polite">Skills 0 / 8</span></p></section>
+<p>Run with the buttons or arrow keys. Press Jump (or Space) to catch the high skills, and balance across the beam.</p>
+<canvas id="g" width="640" height="260" style="width:100%;background:#000;border:1px solid var(--line);border-radius:14px" role="img" aria-label="Running mini game"></canvas>
+<p><button class="btn" id="bl" type="button">◀ Back</button><button class="btn" id="br" type="button">Run ▶</button><button class="btn" id="bj" type="button">Jump ▲</button><button class="btn" id="bx" type="button">Restart ↻</button><br><span id="hud" aria-live="polite">Skills 0 / 8</span></p></section>
 <section><h2>What I do</h2><div class="grid"><div class="card r"><svg viewBox="0 0 64 64" aria-hidden="true" style=""><rect x="12" y="12" width="40" height="28" rx="3"/><path d="M4 48h56l-4-8H8z"/></svg><h3>Web development</h3><div>Python, Django, HTML and CSS</div></div><div class="card r"><svg viewBox="0 0 64 64" aria-hidden="true" style=""><rect x="6" y="10" width="52" height="34" rx="3"/><path d="M24 56h16M32 44v12M20 22l-6 5 6 5M30 33l4-12"/></svg><h3>Databases</h3><div>SQL and MySQL</div></div><div class="card r"><svg viewBox="0 0 64 64" aria-hidden="true" style=""><rect x="18" y="18" width="28" height="28" rx="4"/><path d="M26 8v10M38 8v10M26 46v10M38 46v10M8 26h10M8 38h10M46 26h10M46 38h10"/></svg><h3>IoT and hardware</h3><div>Arduino Uno and GSM module</div></div><div class="card r"><svg viewBox="0 0 64 64" aria-hidden="true" style=""><rect x="20" y="6" width="24" height="52" rx="5"/><path d="M28 50h8"/></svg><h3>App and UI design</h3><div>Certified in Flutter and UI/UX Design</div></div></div><p>Tools: Git and GitHub. Also certified in Python Django.</p></section><section><h2>Strengths</h2><div class="grid"><div class="card r"><h3>Working with people</h3><div>Communication, leadership and team collaboration</div></div><div class="card r"><h3>Working on problems</h3><div>Problem solving, adaptability and time management</div></div><div class="card r"><h3>Languages</h3><div>English and Malayalam</div></div></div></section><section><h2>Education</h2><div class="grid"><div class="card r"><h3>2026 to present</h3><div>MCA, Rajagiri College of Social Sciences</div></div><div class="card r"><h3>2023 to 2026</h3><div>BCA, St. Joseph’s College, Devagiri</div></div><div class="card r"><h3>2022 to 2023</h3><div>Higher Secondary, Commerce with Computer Application, FMGHSS</div></div><div class="card r"><h3>2021</h3><div>SSLC, Girijyothi CMI Public School</div></div></div></section><section class="r"><h2>Project</h2><h3>IoT-based irrigation system</h3><p>Automates irrigation from real-time soil moisture readings using Arduino Uno, sensors and relays, with remote monitoring and motor control over GSM.</p></section><section id="contact"><h2>Get in touch</h2><a class="btn" href="mailto:akanshasantu345@gmail.com">Email</a><a class="btn" href="https://www.linkedin.com/in/akanshasantu/">LinkedIn</a><a class="btn" href="https://github.com/akanshakukku">GitHub</a><a class="btn main" href="/Akansha_Santu_Resume.pdf" download>Download resume</a></section></main>
 <script>
 (function(){
@@ -126,31 +126,56 @@ fl.catch(function(){}).then(start);
 <script>
 (function(){
 var c=document.getElementById('g'),x=c.getContext('2d'),hud=document.getElementById('hud');
-var K=['Python','Django','SQL','MySQL','HTML','CSS','IoT','Git'],car=60,dir=0,got=[],on=false;
-function at(i){return 260+i*230}
+var K=['MySQL','SQL','Python','Django','HTML','CSS','IoT','Git'],X=[240,420,640,840,1140,1300,1560,1720];
+var p,dir,got,y,vy,P,on=false,step,face;
+function reset(){p=60;dir=y=vy=step=0;face=1;got=[];P=[];hud.textContent='Skills 0 / 8'}
+function beam(a){return a>1000&&a<1420}
 function box(a,b,w,h,col){x.fillStyle=col;x.fillRect(a,b,w,h)}
+function line(pts,col,w){x.strokeStyle=col;x.lineWidth=w;x.lineCap=x.lineJoin='round';x.beginPath();pts.forEach(function(q,i){x[i?'lineTo':'moveTo'](q[0],q[1])});x.stroke()}
+function dot(a,b,r,col){x.fillStyle=col;x.beginPath();x.arc(a,b,r,0,7);x.fill()}
+function done(){return got.filter(Boolean).length===8}
+function burst(a,b){for(var i=0;i<24;i++){var g=Math.random()*6.3,v=1+Math.random()*4;P.push({x:a,y:b,u:Math.cos(g)*v,v:Math.sin(g)*v-2,l:50,c:['#fff','#ffd23f','#4dabff','#ff5c8a'][i%4]})}}
+function girl(a,feet){
+  var sw=y?14:Math.sin(step)*14,bal=beam(p)&&!y,w=bal?Math.sin(Date.now()/160)*4:0,hip=feet-28,sh=hip-24,h=sh-12;
+  line([[a,hip],[a-sw,feet]],'#f4f4f4',5);line([[a,hip],[a+sw,y?feet-10:feet]],'#f4f4f4',5);
+  x.fillStyle='#ff5c8a';x.beginPath();x.moveTo(a+w,sh-2);x.lineTo(a-15,hip+4);x.lineTo(a+15,hip+4);x.fill();
+  if(bal){line([[a-28,sh+8-w],[a+w,sh+4],[a+28,sh+8+w]],'#f4f4f4',4)}
+  else{var up=y?-18:14;line([[a-14,sh+up+sw/3],[a+w,sh+4],[a+14,sh+up-sw/3]],'#f4f4f4',4)}
+  dot(a+w-face*11,h+4,6,'#8a5a3b');dot(a+w,h,11,'#f2c7a5');
+  x.fillStyle='#8a5a3b';x.beginPath();x.arc(a+w,h-2,12,3.14,6.29);x.fill();dot(a+w+face*4,h+1,1.8,'#000');
+}
 function draw(){
-  var cam=Math.max(0,car-200),i,j,px;
+  var cam=Math.max(0,p-200),i,j,q;
   box(0,0,640,260,'#000');
-  for(i=0;i<30;i++){px=i*90-cam*.4;var h=60+(i*47)%110;box(px,200-h,70,h,'#222');for(j=0;j<h-20;j+=22){box(px+12,210-h+j,9,9,'#888');box(px+44,210-h+j,9,9,'#555')}}
-  box(0,200,640,60,'#333');for(i=0;i<40;i++)box(i*80-cam%80,230,36,4,'#eee');
-  x.font='600 17px Figtree,sans-serif';x.textAlign='center';
-  K.forEach(function(k,i){if(got[i])return;px=at(i)-cam;box(px-34,150,68,28,'#fff');x.fillStyle='#000';x.fillText(k,px,170)});
-  px=car-cam;box(px-38,184,76,22,'#fff');box(px-20,168,40,18,'#bbb');
-  x.fillStyle='#000';x.strokeStyle='#fff';x.lineWidth=3;[-22,22].forEach(function(o){x.beginPath();x.arc(px+o,208,10,0,7);x.fill();x.stroke()});
-  if(got.filter(Boolean).length===K.length){x.fillStyle='#fff';x.font='800 34px sans-serif';x.fillText('MISSION COMPLETE',320,90)}
+  for(i=0;i<30;i++){q=i*90-cam*.4;var bh=60+(i*47)%110;box(q,220-bh,70,bh,'#1c1c1c');for(j=0;j<bh-20;j+=22){box(q+12,230-bh+j,9,9,'#666');box(q+44,230-bh+j,9,9,'#444')}}
+  box(0,220,640,40,'#333');
+  box(1000-cam,200,420,7,'#c99a5b');for(i=1010;i<1420;i+=100)box(i-cam,207,8,13,'#8a6a3f');
+  x.textAlign='center';x.font='600 16px Figtree,sans-serif';
+  K.forEach(function(k,i){if(got[i])return;var hi=i==2||i==3,ky=hi?70:(beam(X[i])?125:160);q=X[i]-cam;box(q-32,ky,64,26,'#fff');x.fillStyle='#000';x.fillText(k,q,ky+18);if(hi){x.fillStyle='#fff';x.fillText('Jump!',q,ky-10)}});
+  girl(p-cam,(beam(p)?200:220)-y);
+  P.forEach(function(d){box(d.x,d.y,4,4,d.c)});
+  if(done()){x.fillStyle='#fff';x.font='800 32px sans-serif';x.fillText('MISSION COMPLETE',320,45);x.font='600 18px sans-serif';x.fillText('Akansha is ready to join your team!',320,72)}
 }
 function loop(){
-  car=Math.min(at(7)+80,Math.max(40,car+dir*5));
-  K.forEach(function(k,i){if(!got[i]&&Math.abs(car-at(i))<40){got[i]=1;hud.textContent='Skills '+got.filter(Boolean).length+' / 8, got '+k}});
-  draw();if(dir){requestAnimationFrame(loop)}else on=false;
+  p=Math.min(1800,Math.max(40,p+dir*4));if(dir){step+=.3;face=dir}
+  if(y>0||vy>0){y=Math.max(0,y+vy);vy=y?vy-.7:0}
+  var feet=(beam(p)?200:220)-y,cam=Math.max(0,p-200);
+  K.forEach(function(k,i){var ky=(i==2||i==3)?83:(beam(X[i])?138:173);if(!got[i]&&Math.abs(p-X[i])<36&&feet-78<ky+13&&feet>ky){got[i]=1;burst(X[i]-cam,ky);hud.textContent='Skills '+got.filter(Boolean).length+' / 8. Caught: '+k}});
+  if(done()&&Math.random()<.06)burst(60+Math.random()*520,90+Math.random()*60);
+  P=P.filter(function(d){d.x+=d.u;d.y+=d.v;d.v+=.12;return --d.l>0});
+  draw();
+  if(dir||y||vy||P.length||done()||beam(p))requestAnimationFrame(loop);else on=false;
 }
-function go(d){dir=d;if(!on&&d){on=true;loop()}}
+function run(){if(!on){on=true;requestAnimationFrame(loop)}}
+function go(d){dir=d;run()}
+function jump(){if(!y){vy=13;run()}}
 [['bl',-1],['br',1]].forEach(function(b){var e=document.getElementById(b[0]);e.style.cssText='touch-action:none;user-select:none;background:none;font:inherit;color:inherit';
   e.addEventListener('pointerdown',function(){go(b[1])});['pointerup','pointerleave','pointercancel'].forEach(function(n){e.addEventListener(n,function(){go(0)})})});
-addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d)go(d)});
-addEventListener('keyup',function(e){if(e.key.indexOf('Arrow')===0)go(0)});
-draw();
+document.getElementById('bj').addEventListener('click',jump);
+document.getElementById('bx').addEventListener('click',function(){reset();draw()});
+addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0,r=c.getBoundingClientRect(),see=r.top<innerHeight&&r.bottom>0;if(d)go(d);if(see&&(e.key==='ArrowUp'||e.code==='Space')&&e.target.tagName!=='BUTTON'){e.preventDefault();jump()}});
+addEventListener('keyup',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft')go(0)});
+reset();draw();
 })();
 </script>
 <script>
